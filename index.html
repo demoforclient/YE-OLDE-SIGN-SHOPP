@@ -608,24 +608,24 @@ $('#lp2').onclick=function(){show(cur0-1)};$('#ln').onclick=function(){show(cur0
 lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});lb.addEventListener('keydown',function(e){if(e.key==='ArrowRight')show(cur0+1);if(e.key==='ArrowLeft')show(cur0-1)});
 $('#yr').textContent=new Date().getFullYear();
 /* studio */
-var P=function(d,x){return'<path d="'+d+'"'+(x||'')+'/>'},Rc=function(x,y,w,h,r,a){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+(r||0)+'"'+(a||'')+'/>'},WL=function(x,y,r){return'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#141418"/><circle cx="'+x+'" cy="'+y+'" r="'+(r*.42)+'" fill="#c8ccd6"/>'};
+var P=function(d,x){return'<path d="'+d+'"'+(x||'')+'/>'},Rc=function(x,y,w,h,r,a){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+(r||0)+'"'+(a||'')+'/>'},WL=function(x,y,r){var c=function(R,f){return'<circle cx="'+x+'" cy="'+y+'" r="'+R+'" fill="'+f+'"/>'},o=c(r+6,'#222328')+c(r,'#0d0d10')+c(r*.64,'#c9ced8')+c(r*.52,'#5b606b'),i,a;for(i=0;i<5;i++){a=i*1.2566;o+='<line x1="'+x+'" y1="'+y+'" x2="'+(x+Math.cos(a)*r*.56)+'" y2="'+(y+Math.sin(a)*r*.56)+'" stroke="#d5d9e2" stroke-width="'+r*.13+'"/>'}return o+c(r*.16,'#e4e7ee')};
 var GL=' fill="#a9c1d6"',LN=' fill="none" stroke="rgba(0,0,0,.3)" stroke-width="3"',DKF=' fill="#1c1c22"',RED=' fill="#d33"';
 function W(id,l,vb,F,X,a,PR,C,B,d){return{id:id,l:l,vb:vb,F:F,X:X||'',a:a,PR:PR,C:C||F,B:B||'',d:d||0}}
-var T1='M120 40L60 70L20 140L70 165L95 130V400H305V130L330 165L380 140L340 70L280 40C265 70 235 80 200 80C165 80 135 70 120 40Z',T2='M120 40L60 70L20 140L70 165L95 130V400H305V130L330 165L380 140L340 70L280 40C250 50 150 50 120 40Z',H1='M135 48C150 14 250 14 265 48L345 88L388 305L336 316L305 178V410H95V178L64 316L12 305L55 88Z',DM='M58 262C54 140 140 78 216 88C300 100 346 172 340 262Z',BR='M36 262C120 240 290 240 366 262C346 312 96 322 36 262Z',BG='M90 120H310L326 412H74Z',rib=' fill="none" stroke="rgba(0,0,0,.25)" stroke-width="5"',AV='0 0 400 440',VV='0 0 600 320';
-var CAB='M408 100H488C512 100 528 114 540 138L566 190Q572 200 572 214V240H408Z',CABW='M426 112H486C504 112 516 122 526 142L544 180H426Z',VAN='M40 228V112Q40 76 78 72H352Q384 72 404 98L450 150Q500 156 540 168Q566 174 566 204V228Z',PK='M30 232V150Q30 144 36 144H196V104Q196 76 226 72H320Q346 72 364 94L404 144H536Q566 146 568 176V232Z';
-var HDL=P('M140 124C140 30 260 30 260 124',' fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"');
+var T1='M150 42C130 46 105 56 84 66C62 80 44 114 22 156C36 168 56 178 76 183C83 168 91 154 100 144C105 230 98 320 96 398C160 408 240 408 304 398C302 320 295 230 300 144C309 154 317 168 324 183C344 178 364 168 378 156C356 114 338 80 316 66C295 56 270 46 250 42C240 68 222 78 200 78C178 78 160 68 150 42Z',T2='M150 42C130 46 105 56 84 66C62 80 44 114 22 156C36 168 56 178 76 183C83 168 91 154 100 144C105 230 98 320 96 398C160 408 240 408 304 398C302 320 295 230 300 144C309 154 317 168 324 183C344 178 364 168 378 156C356 114 338 80 316 66C295 56 270 46 250 42C235 54 165 54 150 42Z',H1='M152 66C142 22 170 8 200 8C230 8 258 22 248 66C275 72 302 82 322 96C350 132 366 230 382 356L350 364C336 298 318 222 300 172C298 240 303 320 300 382L296 412C230 418 170 418 104 412L100 382C97 320 102 240 100 172C82 222 64 298 50 364L18 356C34 230 50 132 78 96C98 82 125 72 152 66Z',DM='M62 258C56 170 100 90 200 86C300 90 344 170 338 258C250 236 150 236 62 258Z',BR='M62 256C150 232 250 232 338 256C372 270 380 298 350 308C270 282 130 282 50 308C20 298 28 270 62 256Z',BG='M94 146C160 154 240 154 306 146C312 235 322 330 330 408C300 424 100 424 70 408C78 330 88 235 94 146Z',rib=' fill="none" stroke="rgba(0,0,0,.25)" stroke-width="5"',AV='0 0 400 440',VV='0 0 600 320';
+var CAB='M408 96H472C500 96 514 106 524 130L545 170C566 176 574 188 574 208V234Q574 240 566 240H408Z',CABW='M426 112H486C504 112 516 122 526 142L544 180H426Z',VAN='M36 226C32 180 34 110 46 90Q56 76 84 76H344C378 76 396 86 414 106L458 150C500 156 540 166 558 182C568 194 570 212 566 228Q564 234 554 234H46Q38 234 36 226Z',PK='M30 232V154Q30 146 42 144H196L202 108Q206 80 234 78H312Q340 78 356 96L406 142C460 148 520 152 550 162C566 170 570 196 566 226Q564 234 552 234H40Q30 234 30 232Z';
+var HDL=P('M142 150C136 38 264 38 258 150',' fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"');
 var AR=[105,98,190,262],TF=[['Left chest',250,150,80],['Right chest',150,150,80],['Center chest',200,168,120],['Full front',200,232,180],['Oversize',200,238,300]],TB=[['Upper back',200,108,100],['Center back',200,205,160],['Full back',200,245,200],['Oversize',200,238,300]],
 HF=[['Left chest',255,168,80],['Center chest',200,190,130],['Full front',200,240,180],['Oversize',200,245,300]],HB=[['Upper back',200,138,110],['Center back',200,220,170],['Full back',200,262,200],['Oversize',200,245,300]],
 TOTE=[['Center',200,270,150],['Top',200,190,110],['Full',200,288,230]];
 var SZ=['XS','S','M','L','XL','2XL','3XL'],DSZ={S:6,M:12,L:12,XL:12,'2XL':6},ONE=['One size'],DON={'One size':24},QT=['Quantity'],DQ={Quantity:1};
 var GAR={
-tee:{n:'T-shirt',cat:0,u:.095,cs:'a',M:['screen','dtf','emb'],S:SZ,D:DSZ,min:10,W:[W('front','Front',AV,P(T1),P('M120 40C135 70 165 80 200 80S265 70 280 40',rib),AR,TF,0,0,2),W('back','Back',AV,P(T2),P('M120 40C150 50 250 50 280 40',rib),AR,TB,0,0,1)]},
-hoodie:{n:'Hoodie',cat:0,u:.1,cs:'a',M:['screen','dtf','emb'],S:SZ,D:DSZ,min:10,W:[W('front','Front',AV,P(H1),P('M135 48C150 90 250 90 265 48C250 24 150 24 135 48Z',' fill="rgba(0,0,0,.28)"')+P('M130 335H270L282 395H118Z',' fill="rgba(0,0,0,.14)"'),[105,98,190,285],HF,0,0,1),W('back','Back',AV,P(H1),P('M138 52C150 8 250 8 262 52C250 104 150 104 138 52Z',' fill="rgba(0,0,0,.22)"'),[105,98,190,285],HB,0,0,1)]},
-cap:{n:'Cap',cat:0,u:.04,cs:'a',M:['emb','screen','dtf'],S:ONE,D:DON,min:10,W:[W('front','Front',AV,P(DM)+P(BR),P(BR,' fill="rgba(0,0,0,.35)"')+P('M200 90V245',' fill="none" stroke="rgba(0,0,0,.18)" stroke-width="2"'),[130,110,140,120],[['Front center',200,172,100],['Oversize',200,176,190]],P(DM)),W('back','Back',AV,P(DM)+P('M52 262C130 276 270 276 346 262V282C270 298 130 298 52 282Z'),Rc(140,270,120,14,4,' fill="rgba(0,0,0,.3)"'),[130,110,140,120],[['Back strap',200,176,70],['Oversize',200,176,150]],P(DM))]},
+tee:{n:'T-shirt',cat:0,u:.095,cs:'a',M:['screen','dtf','emb'],S:SZ,D:DSZ,min:10,W:[W('front','Front',AV,P(T1),P('M150 42C160 68 178 78 200 78S240 68 250 42',rib),AR,TF,0,0,2),W('back','Back',AV,P(T2),P('M150 42C165 54 235 54 250 42',rib),AR,TB,0,0,1)]},
+hoodie:{n:'Hoodie',cat:0,u:.1,cs:'a',M:['screen','dtf','emb'],S:SZ,D:DSZ,min:10,W:[W('front','Front',AV,P(H1),P('M162 62C160 30 180 22 200 22S240 30 238 62C228 88 214 102 200 112C186 102 172 88 162 62Z',' fill="rgba(0,0,0,.28)"')+P('M140 314H260L288 382H112ZM104 390C170 396 230 396 296 390V394C230 400 170 400 104 394ZM22 336L55 344L54 348L21 340ZM378 336L345 344L346 348L379 340ZM186 98L183 180H188L191 101ZM214 98L217 180H212L209 101Z',' fill="rgba(0,0,0,.14)"'),[105,98,190,285],HF,0,0,1),W('back','Back',AV,P(H1),P('M152 66C150 118 176 144 200 144S250 118 248 66C232 30 168 30 152 66Z',' fill="rgba(0,0,0,.22)"'),[105,98,190,285],HB,0,0,1)]},
+cap:{n:'Cap',cat:0,u:.04,cs:'a',M:['emb','screen','dtf'],S:ONE,D:DON,min:10,W:[W('front','Front',AV,P(DM)+P(BR),P(BR,' fill="rgba(0,0,0,.35)"')+P('M200 88V240M200 88C158 105 132 160 128 243M200 88C242 105 268 160 272 243',' fill="none" stroke="rgba(0,0,0,.18)" stroke-width="2"'),[130,110,140,120],[['Front center',200,172,100],['Oversize',200,176,190]],P(DM)),W('back','Back',AV,P('M62 262C56 170 100 90 200 86C300 90 344 170 338 262C300 274 262 278 248 278C246 230 154 230 152 278C138 278 100 274 62 262Z'),Rc(140,270,120,14,4,' fill="rgba(0,0,0,.3)"'),[130,110,140,120],[['Back strap',200,176,70],['Oversize',200,176,150]],P(DM))]},
 tote:{n:'Tote bag',cat:0,u:.064,cs:'a',M:['screen','dtf'],S:ONE,D:DON,min:10,W:[W('front','Front',AV,P(BG),HDL,[95,150,210,240],TOTE,P(BG)),W('back','Back',AV,P(BG),HDL,[95,150,210,240],TOTE,P(BG))]},
 box:{n:'Box truck',cat:1,u:.53,cs:'v',M:['vin','prt'],S:QT,D:DQ,min:1,W:[W('side','Side',VV,Rc(30,40,370,200,10)+P(CAB),Rc(30,240,542,22,0,DKF)+P(CABW,GL)+P('M404 50V240',LN)+WL(130,268,38)+WL(480,268,38),[40,52,350,176],[['Cargo center',215,140,260],['Cargo full',215,140,340],['Phone number',215,205,220],['Cab door',488,170,80]]),W('rear','Rear',VV,Rc(150,26,300,230,10),P('M300 32V250',LN)+Rc(150,250,300,16,3,DKF)+Rc(158,226,22,14,2,RED)+Rc(420,226,22,14,2,RED)+Rc(170,266,64,28,6,' fill="#141418"')+Rc(366,266,64,28,6,' fill="#141418"'),[160,40,280,190],[['Door center',300,130,220],['Phone number',300,205,200],['Full doors',300,135,280]])]},
-van:{n:'Cargo van',cat:1,u:.35,cs:'v',M:['vin','prt'],S:QT,D:DQ,min:1,W:[W('side','Side',VV,P(VAN),P('M398 104L442 150H404Z',GL)+P('M300 76V224',LN)+WL(140,232,36)+WL(470,232,36),[55,84,330,130],[['Side panel',215,150,260],['Full side',215,150,330],['Phone number',215,200,200],['Front door',420,190,70]]),W('rear','Rear',VV,Rc(170,30,260,220,18),Rc(190,50,105,62,6,GL)+Rc(305,50,105,62,6,GL)+P('M300 34V250',LN)+Rc(170,250,260,14,3,DKF)+Rc(190,266,58,28,6,' fill="#141418"')+Rc(352,266,58,28,6,' fill="#141418"'),[180,120,240,122],[['Door center',300,182,200],['Phone number',300,228,170]])]},
-pickup:{n:'Pickup truck',cat:1,u:.44,cs:'v',M:['vin','prt'],S:QT,D:DQ,min:1,W:[W('side','Side',VV,P(PK),P('M226 84H318Q336 84 348 100L372 134H226Z',GL)+P('M196 144V232',LN)+P('M30 144H196',LN)+WL(120,238,38)+WL(470,238,38),[40,100,520,128],[['Driver door',300,190,150],['Bed side',116,190,120],['Full side',300,185,330]]),W('rear','Tailgate',VV,Rc(140,50,320,200,12),Rc(160,70,280,150,8,' fill="rgba(0,0,0,.08)"')+Rc(150,222,26,16,2,RED)+Rc(424,222,26,16,2,RED)+Rc(150,252,300,14,3,DKF),[160,70,280,150],[['Tailgate center',300,140,220],['Phone number',300,200,200]])]},
+van:{n:'Cargo van',cat:1,u:.35,cs:'v',M:['vin','prt'],S:QT,D:DQ,min:1,W:[W('side','Side',VV,P(VAN),P('M392 96C404 100 412 108 422 118L450 150H392Z',GL)+P('M300 76V224',LN)+WL(140,232,36)+WL(470,232,36),[55,84,330,130],[['Side panel',215,150,260],['Full side',215,150,330],['Phone number',215,200,200],['Front door',420,190,70]]),W('rear','Rear',VV,Rc(170,30,260,220,18),Rc(190,50,105,62,6,GL)+Rc(305,50,105,62,6,GL)+P('M300 34V250',LN)+Rc(170,250,260,14,3,DKF)+Rc(190,266,58,28,6,' fill="#141418"')+Rc(352,266,58,28,6,' fill="#141418"'),[180,120,240,122],[['Door center',300,182,200],['Phone number',300,228,170]])]},
+pickup:{n:'Pickup truck',cat:1,u:.44,cs:'v',M:['vin','prt'],S:QT,D:DQ,min:1,W:[W('side','Side',VV,P(PK),P('M220 90H310Q328 90 342 106L372 138H214Z',GL)+P('M196 144V232',LN)+P('M30 144H196',LN)+WL(120,238,38)+WL(470,238,38),[40,100,520,128],[['Driver door',300,190,150],['Bed side',116,190,120],['Full side',300,185,330]]),W('rear','Tailgate',VV,Rc(140,50,320,200,12),Rc(160,70,280,150,8,' fill="rgba(0,0,0,.08)"')+Rc(150,222,26,16,2,RED)+Rc(424,222,26,16,2,RED)+Rc(150,252,300,14,3,DKF),[160,70,280,150],[['Tailgate center',300,140,220],['Phone number',300,200,200]])]},
 yard:{n:'Yard sign',cat:2,u:.086,cs:'s',M:['prt','screen'],S:QT,D:DQ,min:1,W:[W('a','Side A',AV,P('M150 300V430M250 300V430',' fill="none" stroke="#8d939d" stroke-width="5"')+Rc(55,80,290,225,8),0,[65,90,270,205],[['Headline',200,150,240],['Full sign',200,192,270],['Phone number',200,262,200]],Rc(55,80,290,225,8),Rc(0,425,400,15,0,' fill="rgba(80,120,60,.35)"')),W('b','Side B',AV,P('M150 300V430M250 300V430',' fill="none" stroke="#8d939d" stroke-width="5"')+Rc(55,80,290,225,8),0,[65,90,270,205],[['Headline',200,150,240],['Full sign',200,192,270],['Phone number',200,262,200]],Rc(55,80,290,225,8),Rc(0,425,400,15,0,' fill="rgba(80,120,60,.35)"'))]},
 biz:{n:'Business sign',cat:2,u:.18,cs:'s',M:['vin','prt'],S:QT,D:DQ,min:1,W:[W('wide','Wide',VV,Rc(40,90,520,140,10),Rc(58,108,10,10,5,' fill="rgba(0,0,0,.4)"')+Rc(532,108,10,10,5,' fill="rgba(0,0,0,.4)"')+Rc(58,202,10,10,5,' fill="rgba(0,0,0,.4)"')+Rc(532,202,10,10,5,' fill="rgba(0,0,0,.4)"'),[50,100,500,120],[['Business name',300,150,400],['Name + phone',300,160,460],['Full sign',300,160,500]],0,Rc(0,0,600,320,0,' fill="#cdbfae"')+Rc(44,100,520,140,10,' fill="rgba(0,0,0,.18)"')),W('blade','Blade',AV,Rc(130,95,150,260,10),P('M170 80V95M240 80V95',' stroke="#2a2a2f" stroke-width="4" fill="none"')+Rc(150,110,8,8,4,' fill="rgba(0,0,0,.4)"')+Rc(252,110,8,8,4,' fill="rgba(0,0,0,.4)"'),[140,105,130,240],[['Name',205,150,110],['Full blade',205,225,120]],0,Rc(0,0,400,440,0,' fill="#cdbfae"')+P('M0 72H280',' stroke="#2a2a2f" stroke-width="10" fill="none"'))]},
 banner:{n:'Banner',cat:2,u:.14,cs:'s',M:['prt','vin'],S:QT,D:DQ,min:1,W:[W('ban','Banner',VV,Rc(40,70,520,190,4),Rc(46,76,508,178,0,' fill="none" stroke="rgba(0,0,0,.2)" stroke-dasharray="4 3"')+Rc(52,82,10,10,5,' fill="rgba(0,0,0,.45)"')+Rc(538,82,10,10,5,' fill="rgba(0,0,0,.45)"')+Rc(52,238,10,10,5,' fill="rgba(0,0,0,.45)"')+Rc(538,238,10,10,5,' fill="rgba(0,0,0,.45)"'),[55,85,490,160],[['Headline',300,150,440],['Full banner',300,165,500],['Phone number',300,220,260]],0,Rc(0,0,600,320,0,' fill="#dcd3c5"'))]}};
@@ -673,7 +673,7 @@ return '<filter id="wr" x="-8%" y="-8%" width="116%" height="116%">'+N+'<feDispl
 function RSC(G,V){var c=S.g,F=V.F,sh,g=(GY[c]||{})[S.v]||[0,0],x=V.X.replace(/#a9c1d6/g,'url(#gls)').replace(/#c8ccd6/g,'url(#hub)'),b=V.B.replace(/#cdbfae|#dcd3c5/g,'none'),nk='';
 if(G.cs==='v')sh='<ellipse cx="300" cy="'+(g[0]-3)+'" rx="'+g[1]+'" ry="12" fill="#000" opacity=".45" filter="url(#bl)"/>';
 else sh='<g filter="url(#bl)" opacity="'+(G.cs==='a'?.42:.3)+'" transform="translate(7 15)" fill="#000">'+F+'</g>';
-if(c==='tee'&&S.v==='front'){var p='<path d="M120 40C150 50 250 50 280 40C265 70 235 80 200 80C165 80 135 70 120 40Z"/>';nk='<g fill="'+col()+'">'+p+'</g><g fill="#000" opacity=".4">'+p+'</g>'}
+if(c==='tee'&&S.v==='front'){var p='<path d="M150 42C175 36 225 36 250 42C240 68 222 78 200 78C178 78 160 68 150 42Z"/>';nk='<g fill="'+col()+'">'+p+'</g><g fill="#000" opacity=".4">'+p+'</g>'}
 return sh+b+'<g fill="'+col()+'" color="'+col()+'">'+F+'</g>'+x+nk}
 function RLT(G,V){var F=V.F,cp=' clip-path="url(#gc)" pointer-events="none"',R='<rect x="-200" y="-200" width="1000" height="900"'+cp,ao=F.replace(/<(path|rect) /g,'<$1 fill="none" stroke="#000" stroke-width="20" '),o='';
 if(G.cs==='a')o=R+' filter="url(#lt)" style="mix-blend-mode:multiply" opacity=".92"/>'+R+' filter="url(#wv)" style="mix-blend-mode:soft-light" opacity=".7"/><g filter="url(#bs)" opacity=".5"'+cp+' style="mix-blend-mode:multiply">'+ao+'</g>';
@@ -932,6 +932,124 @@ return bs>=Math.max(2,Math.ceil(w.length*.6))?best:''}
 fb=function(){var f=siteFind(lastQ);if(f){bot('Here is what our site says:\n'+f,['q','c']);return}
 AC.ask=['Email this question','mailto:'+SHOP_EMAIL+'?subject='+encodeURIComponent('Question from the website')+'&body='+encodeURIComponent(lastQ)];
 bot('I’m not sure about that one, and I don’t want to guess. You can send your question to the shop or call '+SHOP_TEL+'.',['ask','c','q'])};
+/* Real-time 3D product mockups (Three.js). The 2D editor remains the source of truth. */
+(function(){
+  var stage=document.querySelector('#gv')&&document.querySelector('#gv').parentNode;
+  if(!stage)return;
+  var btn=document.createElement('button');btn.type='button';btn.textContent='3D mockup';
+  btn.style.cssText='position:absolute;right:.8rem;bottom:.8rem;z-index:4;padding:.65rem 1rem;border:0;border-radius:99px;background:#5a100c;color:#fff;font-weight:700;cursor:pointer;box-shadow:0 3px 12px #0003';
+  stage.appendChild(btn);
+  var view=null,busy=false,threePromise=null;
+  function loadThree(){if(window.THREE)return Promise.resolve();if(threePromise)return threePromise;threePromise=new Promise(function(resolve,reject){var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js';s.onload=resolve;s.onerror=reject;document.head.appendChild(s)});return threePromise}
+  function material(color,rough,metal){return new THREE.MeshStandardMaterial({color:color||'#fff',roughness:rough==null?.68:rough,metalness:metal||0})}
+  function meshBox(parent,w,h,d,mat,x,y,z,bevel){var m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);m.position.set(x||0,y||0,z||0);parent.add(m);return m}
+  function cyl(parent,r,depth,mat,x,y,z,axis){var m=new THREE.Mesh(new THREE.CylinderGeometry(r,r,depth,40),mat);m.position.set(x,y,z);if(axis==='z')m.rotation.x=Math.PI/2;parent.add(m);return m}
+  function makeArtwork(){
+    var src=document.querySelector('#gv');if(!src)return null;
+    var clone=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    clone.setAttribute('xmlns','http://www.w3.org/2000/svg');clone.setAttribute('viewBox',src.getAttribute('viewBox')||'0 0 400 440');clone.setAttribute('width','1200');clone.setAttribute('height','900');
+    var defs=src.querySelector('defs');if(defs)clone.appendChild(defs.cloneNode(true));
+    Array.from(src.querySelectorAll('[data-id]')).filter(function(n){return !n.parentElement.closest('[data-id]')}).forEach(function(n){clone.appendChild(n.cloneNode(true))});
+    Array.from(clone.querySelectorAll('*')).forEach(function(n){if(n.tagName.toLowerCase()==='image'){var href=n.getAttribute('href')||n.getAttributeNS('http://www.w3.org/1999/xlink','href');if(href)n.setAttribute('href',href)}});
+    return new Promise(function(resolve){var im=new Image();im.onload=function(){var c=document.createElement('canvas');c.width=1200;c.height=900;var ctx=c.getContext('2d');ctx.drawImage(im,0,0,1200,900);var t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;resolve(t)};im.onerror=function(){resolve(null)};im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(clone))});
+  }
+  function applyTexture(parent,tex,w,h,x,y,z,rotationY){if(!tex)return;var m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({map:tex,transparent:true,side:THREE.DoubleSide,depthWrite:false}));m.position.set(x,y,z);m.rotation.y=rotationY||0;parent.add(m);return m}
+  function wheels(parent,x,y,z,r){var rubber=material('#17191d',.94),hub=material('#b9c0c8',.28,.72),dark=material('#333942',.4,.6);cyl(parent,r,.22,rubber,x,y,z,'z');cyl(parent,r*.66,.235,dark,x,y,z+(z>0?.125:-.125),'z');cyl(parent,r*.43,.24,hub,x,y,z+(z>0?.14:-.14),'z');for(var i=0;i<8;i++){var a=i*Math.PI/4;var spoke=meshBox(parent,r*.12,r*.58,.025,material('#e4e8ed',.28,.7),x+Math.sin(a)*r*.22,y+Math.cos(a)*r*.22,z+(z>0?.155:-.155));spoke.rotation.z=-a} }
+  function vehicle(kind,root,tex){
+    var white=material((typeof col==='function'?col():'#f5f5f3'),.48,.12),glass=material('#253c50',.2,.35),black=material('#17191d',.78),chrome=material('#aeb7bf',.24,.8),red=material('#c52c25',.28),amber=material('#f4a62a',.3);
+    var isBox=kind==='box',isVan=kind==='van',isPickup=kind==='pickup';
+    var length=isBox?4.3:isVan?3.8:4.1, bodyH=isBox?1.95:isVan?1.55:1.15, bodyW=isBox?1.82:1.72;
+    // Frame, floor and cargo body
+    meshBox(root,length*.92,.22,bodyW,black,0,.48,0);
+    if(isBox){meshBox(root,2.75,2.05,bodyW,white,-.68,1.72,0);meshBox(root,2.78,.045,bodyW+.035,material('#dfe3e6',.4),-.68,2.76,0);
+      // Rear door seams and lower rub rail
+      for(var i=-1;i<=1;i++)meshBox(root,.018,1.8,.018,material('#c5cbd0',.6),-2.07,1.72,i*.55);
+      meshBox(root,2.75,.13,bodyW+.05,black,-.68,.68,0);
+      applyTexture(root,tex,2.58,1.55,-.68,1.73,.916,0);
+      applyTexture(root,tex,2.58,1.55,-.68,1.73,-.916,Math.PI);
+    }else if(isVan){
+      meshBox(root,3.55,1.5,1.65,white,-.12,1.48,0);
+      // curved roof impression and front hood
+      meshBox(root,1.12,.48,1.66,white,1.45,1.12,0);
+      var wind=meshBox(root,.04,.76,1.42,glass,2.015,1.72,0);wind.rotation.z=-.16;
+      meshBox(root,1.15,.055,1.7,black,1.42,.78,0);
+      applyTexture(root,tex,2.45,.88,-.18,1.48,.842,0);applyTexture(root,tex,2.45,.88,-.18,1.48,-.842,Math.PI);
+    }else{
+      meshBox(root,2.35,.9,1.68,white,-.58,1.02,0);meshBox(root,1.28,.72,1.68,white,1.15,1.25,0);
+      meshBox(root,.045,.58,1.42,glass,1.82,1.55,0);
+      meshBox(root,1.28,.08,1.72,black,1.12,.72,0);
+      meshBox(root,1.35,.7,1.7,white,-1.95,1.18,0);
+      applyTexture(root,tex,1.9,.56,-.55,1.04,.855,0);applyTexture(root,tex,1.9,.56,-.55,1.04,-.855,Math.PI);
+    }
+    // Cab door glazing, mirrors, front fascia and lamps
+    if(!isBox){[-.58,.52].forEach(function(x){meshBox(root,.55,.42,.018,glass,x,1.58,.851);meshBox(root,.5,.035,.035,chrome,x,1.34,.87)});}
+    meshBox(root,.08,.18,.13,black,1.82,1.3,.9);meshBox(root,.08,.18,.13,black,1.82,1.3,-.9);
+    meshBox(root,.09,.17,.12,glass,1.91,1.43,.98);meshBox(root,.09,.17,.12,glass,1.91,1.43,-.98);
+    meshBox(root,.09,.24,.32,chrome,length/2+.025,.82,0);
+    [-.58,.58].forEach(function(z){meshBox(root,.08,.22,.3,amber,length/2+.035,1.02,z);meshBox(root,.08,.18,.3,red,-length/2-.025,.93,z)});
+    meshBox(root,.06,.42,.78,black,length/2+.04,.62,0);
+    // wheels on both sides
+    var axles=isBox?[-1.55,1.35]:[-1.28,1.35];axles.forEach(function(x){wheels(root,x,.62,bodyW/2+.06,.48);wheels(root,x,.62,-bodyW/2-.06,.48)});
+    // underbody detail, mirrors, handles
+    meshBox(root,length*.72,.16,.72,material('#30343a',.8),0,.28,0);
+    [-.65,.48].forEach(function(x){meshBox(root,.16,.035,.025,chrome,x,1.23,.87)});
+    // rear bumper and tail lamps
+    meshBox(root,.12,.16,bodyW+.1,chrome,-length/2-.05,.55,0);
+    root.rotation.y=-.12;
+  }
+  function apparel(kind,root,tex){
+    var fabric=material((typeof col==='function'?col():'#f2f2ef'),.94,0);fabric.side=THREE.DoubleSide;
+    if(kind==='cap'){
+      var crown=new THREE.Mesh(new THREE.SphereGeometry(.78,40,24,0,Math.PI*2,0,Math.PI/2),fabric);crown.scale.set(1.15,.9,.92);crown.position.y=1;root.add(crown);
+      var brim=new THREE.Mesh(new THREE.SphereGeometry(.72,32,12,Math.PI,Math.PI,0,Math.PI/2),fabric);brim.scale.set(1.1,.08,.7);brim.position.set(0,.58,.56);root.add(brim);
+      applyTexture(root,tex,.9,.48,0,1.02,.69,0);
+    }else{
+      var torso=meshBox(root,1.8,2.25,.18,fabric,0,1.1,0);torso.geometry=new THREE.BoxGeometry(1.8,2.25,.5);
+      [-1,1].forEach(function(s){var sleeve=meshBox(root,.72,.55,.42,fabric,s*1.18,1.75,0);sleeve.rotation.z=s*.48});
+      meshBox(root,1.84,.12,.53,fabric,0,0,0);
+      applyTexture(root,tex,1.05,1.1,0,1.23,.258,0);
+      var back=applyTexture(root,tex,1.05,1.1,0,1.23,-.258,Math.PI);
+    }
+  }
+  function sign(kind,root,tex){var board=material('#f7f7f4',.5,.04),edge=material('#858d95',.42,.5),dark=material('#30343a',.75);var w=kind==='banner'?3.1:2.7,h=kind==='yard'?1.65:kind==='banner'?1.05:1.25;
+    meshBox(root,w,h,.12,edge,0,1.2,0);meshBox(root,w-.08,h-.08,.035,board,0,1.2,.08);applyTexture(root,tex,w-.12,h-.12,0,1.2,.102,0);applyTexture(root,tex,w-.12,h-.12,0,1.2,-.102,Math.PI);
+    if(kind==='yard'){[-.72,.72].forEach(function(x){meshBox(root,.07,1.3,.07,edge,x,.15,0)})}
+    if(kind==='banner'){[-1.62,1.62].forEach(function(x){cyl(root,.045,1.2,dark,x,1.2,0,'y')})}
+    if(kind==='biz'){meshBox(root,w+.18,.12,.28,dark,0,1.9,0);}
+  }
+  function tote(root,tex){var cloth=material('#e9e4d8',.98),strap=material('#b9ad99',.95);meshBox(root,1.55,1.55,.18,cloth,0,.9,0);[-.48,.48].forEach(function(x){var a=new THREE.Mesh(new THREE.TorusGeometry(.34,.055,12,40,Math.PI),strap);a.position.set(x,1.78,0);a.rotation.z=Math.PI;root.add(a)});applyTexture(root,tex,1.1,.9,0,1,.105,0)}
+  function show(){
+    var kind=window.S&&S.g||'box';
+    return makeArtwork().then(function(tex){
+      var el=document.createElement('div');el.style.cssText='position:absolute;inset:0;z-index:3;overflow:hidden;border-radius:8px;background:radial-gradient(ellipse at 50% 32%,#ffffff 0%,#dce4eb 48%,#9aa8b5 100%);touch-action:none';
+      el.innerHTML='<div style="position:absolute;z-index:2;top:12px;left:0;right:0;text-align:center;color:#26313c;font:600 13px system-ui;pointer-events:none">Drag to rotate · Scroll to zoom</div><button type="button" aria-label="Close 3D view" style="position:absolute;z-index:4;right:12px;top:10px;border:0;border-radius:20px;padding:7px 12px;background:#50100d;color:#fff;font-weight:700;cursor:pointer">2D editor</button>';
+      stage.appendChild(el);var W=el.clientWidth||500,H=el.clientHeight||340;
+      var renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(2,window.devicePixelRatio||1));renderer.setSize(W,H);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;el.insertBefore(renderer.domElement,el.firstChild);
+      var scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(34,W/H,.1,100);camera.position.set(6,4.3,8);camera.lookAt(0,1,0);
+      scene.add(new THREE.HemisphereLight(0xffffff,0x66717e,2));var key=new THREE.DirectionalLight(0xffffff,3.2);key.position.set(-4,8,6);key.castShadow=true;scene.add(key);var fill=new THREE.DirectionalLight(0xffffff,1.5);fill.position.set(5,4,-5);scene.add(fill);
+      var ground=new THREE.Mesh(new THREE.PlaneGeometry(200,200),material('#9da7b1',.9));ground.rotation.x=-Math.PI/2;ground.position.y=-.04;ground.receiveShadow=true;scene.add(ground);
+      var product=new THREE.Group();scene.add(product);
+      if(['box','van','pickup'].indexOf(kind)>=0)vehicle(kind,product,tex);
+      else if(['tee','hoodie','cap'].indexOf(kind)>=0)apparel(kind,product,tex);
+      else if(kind==='tote')tote(product,tex);
+      else sign(kind,product,tex);
+      product.traverse(function(o){if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
+      var targetX=0,targetY=0,drag=null,zoom=1,raf=0,closed=false;
+      function resize(){var w=el.clientWidth||W,h=el.clientHeight||H;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h)}
+      if(window.ResizeObserver)new ResizeObserver(resize).observe(el);
+      function animate(){if(closed)return;raf=requestAnimationFrame(animate);product.rotation.y+=(targetY-product.rotation.y)*.12;product.rotation.x+=(targetX-product.rotation.x)*.12;camera.position.set(6/zoom,4.2/zoom,8/zoom);camera.lookAt(0,1,0);renderer.render(scene,camera)}animate();
+      renderer.domElement.addEventListener('pointerdown',function(e){drag={x:e.clientX,y:e.clientY};renderer.domElement.setPointerCapture(e.pointerId)});
+      renderer.domElement.addEventListener('pointermove',function(e){if(!drag)return;targetY+=(e.clientX-drag.x)*.009;targetX=Math.max(-.35,Math.min(.35,targetX+(e.clientY-drag.y)*.004));drag={x:e.clientX,y:e.clientY}});
+      ['pointerup','pointercancel','lostpointercapture'].forEach(function(n){renderer.domElement.addEventListener(n,function(){drag=null})});
+      renderer.domElement.addEventListener('wheel',function(e){e.preventDefault();zoom=Math.max(.65,Math.min(1.8,zoom*(e.deltaY>0?.92:1.08)))},{passive:false});
+      el.querySelector('button').onclick=close;
+      function close(){if(closed)return;closed=true;cancelAnimationFrame(raf);renderer.dispose();if(tex)tex.dispose();el.remove();view=null;btn.textContent='3D mockup'}
+      view={close:close};btn.textContent='Close 3D';
+    });
+  }
+  btn.addEventListener('click',function(){if(view){view.close();return}if(busy)return;busy=true;btn.textContent='Loading 3D…';loadThree().then(show).catch(function(){btn.textContent='3D unavailable';if(typeof toast==='function')toast('Could not load the 3D viewer. Check your internet connection.');}).then(function(){busy=false;if(!view)btn.textContent='3D mockup'})});
+})();
+
 })();</script><script>(function(){var el=document.getElementById('studio-sec');if(!el)return;function go(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Anton&family=Pacifico&family=Playfair+Display:wght@800&family=Space+Mono:wght@700&display=swap';document.head.appendChild(l)}
 if(!window.IntersectionObserver)return go();var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){io.disconnect();go()}},{rootMargin:'300px'});io.observe(el)})();</script>
 <dialog id="pv" style="max-width:640px;width:92vw;max-height:85vh;padding:1.2rem;border:1px solid #ccc;border-radius:8px"><form method="dialog"><button class="btn">Close</button></form><h2>Privacy</h2>
